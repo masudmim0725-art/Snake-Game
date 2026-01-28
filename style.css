@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+  user-select: none;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: url("../img/bg.jpg") no-repeat center / cover;
+  font-family: Arial, sans-serif;
+}
+
+/* ========= GAME CANVAS ========= */
+canvas {
+  width: 500px;
+  height: 500px;
+  background: #c8e6c9;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* ========= UI PANEL ========= */
+#ui {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(255,255,255,0.85);
+  padding: 10px 14px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+}
+
+/* SCORE */
+#scoreBox {
+  font-size: 18px;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+/* LEVEL */
+#levelBox {
+  font-size: 16px;
+  color: #1565c0;
+  margin-top: 4px;
+}
+
+/* HIGH SCORE */
+#highBox {
+  font-size: 16px;
+  color: #d32f2f;
+  margin-top: 4px;
+}
+
+/* ========= SOUND CONTROLS ========= */
+#soundControls {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#soundToggle {
+  padding: 5px 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #2e7d32;
+  color: white;
+}
+
+#soundToggle.off {
+  background: #9e9e9e;
+}
+
+#volume {
+  width: 90px;
+  cursor: pointer;
+}
+
+/* ========= MOBILE ========= */
+@media (max-width: 600px) {
+  canvas {
+    width: 90vw;
+    height: 90vw;
+  }
+
+  #ui {
+    top: 10px;
+    left: 10px;
+    font-size: 14px;
+  }
+}
